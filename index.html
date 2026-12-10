@@ -124,9 +124,14 @@
     border-radius:6px;
     padding:3px 8px;
   }
+  .cardlinks{
+    display:flex;
+    flex-wrap:wrap;
+    gap:4px 18px;
+    margin-top:14px;
+  }
   .card .more{
     display:inline-block;
-    margin-top:12px;
     font-size:14px;
     font-weight:600;
   }
@@ -215,7 +220,9 @@
       I'm a data analyst with an accounting background. I build Power BI dashboards, write SQL,
       and use Python to turn messy business data into decisions people can act on. I trained for
       590+ hours on the Digilians Professional Data Analyst &amp; AI Track, and I spent six months
-      as an accountant, so I know where the numbers come from before I chart them.
+      as an accountant, so I know where the numbers come from before I chart them. On my
+      Digilians capstone I worked on the ETL pipeline and dashboard layout for a PMO data
+      platform built on Primavera P6, SQL Server and Power BI.
     </p>
   </section>
 
@@ -224,70 +231,84 @@
     <div class="cards">
 
       <article class="card">
+        <h3>PMO Integrated Data Intelligence Platform (capstone)</h3>
+        <p>
+          Team capstone for the Digilians data analyst track. Primavera P6 schedules and Excel exports go through a Python ETL pipeline into SQL Server and a Power BI dashboard, so a PMO can see schedule and cost health in one place. I worked on data cleaning and preparation, the Python ETL scripts, SQL views, DAX and the dashboard layout.
+        </p>
+        <div class="tech"><span>Python</span><span>Primavera P6</span><span>SQL Server</span><span>Power BI</span><span>Excel</span></div>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/pmo-data-intelligence-platform">Code on GitHub →</a></div>
+      </article>
+
+      <article class="card">
         <h3>AdventureWorks — Power BI Business Intelligence</h3>
         <p>
-          Started from business questions about revenue growth, profitability, customer value,
-          returns and pricing. Cleaned the data in Power Query, built a relational model, then
-          built Executive, Product and Customer reports with what-if pricing analysis,
-          key influencers, drill-through and bookmarks.
+          Started from business questions about revenue growth, profitability, customer value, returns and pricing. Cleaned the data in Power Query, built a relational model, then built Executive, Product and Customer reports with what-if pricing analysis, key influencers, drill-through and bookmarks.
         </p>
         <div class="tech"><span>Power BI</span><span>Power Query</span><span>DAX</span><span>Data modeling</span></div>
-        <a class="more" href="https://lnkd.in/p/ep4PSuf5">View the project post →</a>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/adventureworks-powerbi">Code on GitHub →</a><a class="more" href="https://lnkd.in/p/ep4PSuf5">Project post →</a></div>
       </article>
 
       <article class="card">
         <h3>Digilians Training Center — SQL &amp; Power BI</h3>
         <p>
-          Wrote SQL views organising trainee, attendance, grade, course, instructor, faculty and
-          lab data, then modelled it in Power BI and built a dashboard covering trainee
-          performance, attendance, grade distribution and pass rate.
+          Wrote SQL views organising trainee, attendance, grade, course, instructor, faculty and lab data, then modelled it in Power BI and built a dashboard covering trainee performance, attendance, grade distribution and pass rate.
         </p>
         <div class="tech"><span>SQL Server</span><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
-        <a class="more" href="https://lnkd.in/p/e984ffcW">View the project post →</a>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/digilians-sql-powerbi">Code on GitHub →</a><a class="more" href="https://lnkd.in/p/e984ffcW">Project post →</a></div>
       </article>
 
       <article class="card">
         <h3>AdventureWorks — Excel Sales Analysis</h3>
         <p>
-          Prepared raw sales data in Power Query and modelled sales, customers, products,
-          calendar, territory and returns. Built an interactive PivotTable dashboard across year,
-          quarter, country, product, customer and weekday to look at profitability, market
-          performance and returns.
+          Prepared raw sales data in Power Query and modelled sales, customers, products, calendar, territory and returns. Built an interactive PivotTable dashboard across year, quarter, country, product, customer and weekday to look at profitability, market performance and returns.
         </p>
         <div class="tech"><span>Excel</span><span>Power Query</span><span>PivotTables</span><span>Dashboard design</span></div>
-        <a class="more" href="https://lnkd.in/p/eqHjAyE6">View the project post →</a>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/adventureworks-excel-dashboard">Code on GitHub →</a><a class="more" href="https://lnkd.in/p/eqHjAyE6">Project post →</a></div>
       </article>
 
       <article class="card">
         <h3>Udemy Courses Data Analysis — Python</h3>
         <p>
-          Analysed a dataset of 3,683 Udemy courses across subjects, prices, subscribers, reviews,
-          lectures and levels, cleaning and transforming course and datetime fields before the
-          analysis.
+          Analysed a dataset of 3,683 Udemy courses across subjects, prices, subscribers, reviews, lectures and levels, cleaning and transforming course and datetime fields before the analysis.
         </p>
         <div class="tech"><span>Python</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span><span>Seaborn</span></div>
-        <a class="more" href="https://lnkd.in/p/ehG2VRUQ">View the project post →</a>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/udemy-courses-python-analysis">Code on GitHub →</a><a class="more" href="https://lnkd.in/p/ehG2VRUQ">Project post →</a></div>
       </article>
 
       <article class="card">
         <h3>Tableau — Data Visualization Project</h3>
         <p>
-          Built an interactive Tableau dashboard to explore and communicate key business trends
-          and metrics.
+          Built an interactive Tableau dashboard to explore and communicate key business trends and metrics, with worksheets on gross sales, orders by country, orders by type, cost by category and cost by date.
         </p>
         <div class="tech"><span>Tableau</span><span>Data visualization</span></div>
-        <a class="more" href="https://lnkd.in/p/eqjTRWry">View the project post →</a>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/tableau-sales-dashboard">Code on GitHub →</a><a class="more" href="https://lnkd.in/p/eqjTRWry">Project post →</a></div>
       </article>
 
       <article class="card">
         <h3>House Price Prediction — Machine Learning</h3>
         <p>
-          Cleaned housing data, handled missing values and prepared categorical features, then ran
-          one-hot encoding, a train/test split and linear regression. Evaluated with R², MAE and
-          RMSE, reaching R² 96.55% on test data and predicting about 1.98M EGP for a new property.
+          Cleaned housing data, handled missing values and prepared categorical features, then ran one-hot encoding, a train/test split and linear regression. Evaluated with R², MAE and RMSE, reaching R² 96.55% on test data and predicting about 1.98M EGP for a new property.
         </p>
         <div class="tech"><span>Python</span><span>Scikit-learn</span><span>Linear regression</span></div>
-        <a class="more" href="https://lnkd.in/p/e8PS4i32">View the project post →</a>
+        <div class="cardlinks"><a class="more" href="https://lnkd.in/p/e8PS4i32">Project post →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>Maven Market — Power BI Report</h3>
+        <p>
+          Power BI report on the Maven Market retail dataset: transactions, products, customers and stores, with KPI cards, a gauge, a treemap, a pivot table, a line chart and a slicer.
+        </p>
+        <div class="tech"><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/maven-market-powerbi">Code on GitHub →</a></div>
+      </article>
+
+      <article class="card">
+        <h3>E-Commerce Tele-Sales — Excel KPI Report</h3>
+        <p>
+          Excel workbook on a tele-sales operation: about 50,000 rows of calls and orders with interest levels, follow-up dates and meeting outcomes, summarised in KPI and reporting sheets.
+        </p>
+        <div class="tech"><span>Excel</span><span>PivotTables</span><span>KPIs</span></div>
+        <div class="cardlinks"><a class="more" href="https://github.com/nourhan-omar-data/ecommerce-telesales-excel-report">Code on GitHub →</a></div>
       </article>
 
     </div>
